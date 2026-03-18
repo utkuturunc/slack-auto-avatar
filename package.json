@@ -1,0 +1,20 @@
+{
+  "name": "slack-auto-avatar",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "start": "bun run index.ts"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "@types/cron": "^2.4.3"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "cron": "^4.4.0",
+    "hono": "^4.12.3"
+  }
+}
